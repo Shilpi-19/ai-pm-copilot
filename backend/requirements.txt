@@ -1,0 +1,18 @@
+# Pin versions for reproducibility. These were reasonable at time of writing
+# (mid-2026) but you should confirm against current releases:
+#   LangGraph:  https://langchain-ai.github.io/langgraph/
+#   Anthropic:  https://docs.claude.com/en/api/overview
+fastapi==0.115.*
+uvicorn[standard]==0.34.*
+pydantic==2.*
+pydantic-settings==2.*
+anthropic>=0.40,<1.0
+langgraph>=0.2,<0.3        # API has churned across minor versions — verify imports
+langchain-core>=0.3,<0.4
+sqlalchemy==2.*
+psycopg[binary]==3.*
+alembic==1.*
+tavily-python>=0.5
+python-dotenv==1.*
+httpx==0.27.*
+openai>=1.0
